@@ -95,16 +95,15 @@ The reference genome was indexed using STAR with the following files:
 
 ```bash
 ~/workspace/scRNAseq/tools/STAR-2.7.11a/source/STAR \
-  --runThreadN 60 \
-  --runMode genomeGenerate \
-  --genomeDir ~/workspace/scRNAseq/genome_index \
-  --genomeFastaFiles ~/workspace/scRNAseq/genome/genomeV5.fa \
-  --sjdbGTFfile ~/workspace/scRNAseq/genome/Annotation_Reg_Embryo_500_cleanOverlap0.5_3_restranded_exp345.gtf \
-  --sjdbOverhang 59 \
-  --limitGenomeGenerateRAM 480000000000
+--runThreadN 60 \
+--runMode genomeGenerate \
+--genomeDir ~/workspace/scRNAseq/genome_index \
+--genomeFastaFiles ~/workspace/scRNAseq/genome/genomeV5.fa \
+--sjdbGTFfile ~/workspace/scRNAseq/genome/Annotation_Reg_Embryo_500_cleanOverlap0.5_3_restranded_exp345.gtf \
+--sjdbOverhang 59 \
+--limitGenomeGenerateRAM 480000000000
 
 ```
-
 	•	sjdbOverhang = read length - 1 (we used 59 for 60 bp reads)
 	•	Output was saved to genome_index/
 
