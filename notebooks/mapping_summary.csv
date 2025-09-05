@@ -1,0 +1,16 @@
+,coverage_count,varnames_from_source,collapse_stat
+Total transcripts (adata.var rows),37143.0,,
+Has Dmel hit,30489.0,,
+Has Human hit,30489.0,,
+Has both Dmel & Human,30489.0,,
+Only Dmel,0.0,,
+Only Human,0.0,,
+Unmapped (neither),6654.0,,
+dmel,,30489.0,
+human,,0.0,
+phaw,,6654.0,
+Total transcripts with Dmel name,,,30485.0
+Unique Dmel names (genes),,,41.0
+Mean transcripts per Dmel gene,,,3.0159279778393353
+Median transcripts per Dmel gene,,,2.0
+Max transcripts merged into one gene,,,194.0
